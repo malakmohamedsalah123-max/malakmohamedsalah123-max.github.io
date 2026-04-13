@@ -1,0 +1,196 @@
+/* ===== BODY ===== */
+body {
+  background-color: #ffffff; /* خلفية بيضاء */
+  color: #2c3e50; /* نص غامق ليتناسب مع الخلفية */
+  line-height: 1.6;
+}
+
+
+
+/* ===== NAVBAR ===== */
+nav {
+  background-color: #2c3e50; /* رمادي غامق */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 20px;
+  border-top: 2px solid #3498db; /* خط أزرق فاتح للفصل */
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #3498db; /* تأثير hover أزرق فاتح */
+}
+
+/* ===== MAIN ===== */
+main {
+  max-width: 1000px;
+  margin: auto;
+ padding: 20px;
+  background-color: #ffffff; /* خلفية بيضاء للمحتوى */
+ border-radius: 10px;
+}
+
+.lap{
+  width: 400px;              /* حجم الصورة */  
+  margin: 10px ;            /* مسافة فوق وتحت */
+  display: block;
+  margin-left: auto;
+  margin-right: auto;     
+  top: 0.1px; ;   /* يخليها في النص */
+}
+
+/* ===== SECTION ===== */
+section {
+  margin:auto;
+}
+body {
+  margin: 0;
+}
+
+.cont {
+  text-align: center;
+}
+
+.tittle {
+  height: 100vh;
+  flex-direction: column;   /* يخلي العناصر فوق بعض */
+  align-items: center;      /* يخليهم في النص */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  
+  position: relative;}
+
+
+.big {
+  color: #2c3e50;
+  font-size: 60px;
+  font-weight: bold;
+  z-index: 2;
+  margin-right: -1px; /* تحريك يمين */
+    top: 13%;              /* push halfway down */
+  left: 50%;               /* push halfway across */
+  transform: translate(-50%, -50%);
+  position: absolute;
+}
+
+.small {
+  
+  font-size: 110px;
+  font-weight: bold;
+  color:#2c3e50;
+  opacity: 0.31; /* ده السر 👈 */
+  z-index: 1;
+  
+  margin:auto;
+  
+}
+ main section img {
+  width: 250px;              /* حجم الصورة */  
+  display: block;
+  margin-left: 79%; 
+  top: -223px;;
+  position: relative;
+ }
+ 
+
+.form{
+  margin-top: -350px;
+}
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: white;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+table th {
+  background-color: #2c3e50;
+  color: white;
+}
+
+table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+table tr:hover {
+  background-color: #e3f2fd;
+  transition: 0.3s;
+}
+
+/* ===== FORM ===== */
+form {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: auto;
+}
+
+/* inputs + textarea */
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* button */
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #2c3e50;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+  background-color: #2c3e50;
+  color: white;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  form {
+    width: 90%;
+  }
+}
